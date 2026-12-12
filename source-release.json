@@ -1,13 +1,13 @@
 {
-  "format": 2,
-  "version": "2.1.41",
+  "version": "2.1.43",
+  "tag": "fbmm-v2.1.43",
   "repository": "ArtVsTheWorld/DynastyCOT",
-  "revision": "ae9910561de6e6c327fb6051926e8a3087f7b242",
+  "revision": "c04a88407aa86f8b2014a3bd84811d2df0366c2d",
   "modulePath": "Modules/GamedayAtmosphere",
-  "archive": "GamedayAtmosphere-2.1.41.zip",
-  "archiveSha256": "799810ee4e7f451873f616858669fa14b70b168a8cd0170538cfa3eee440795e",
-  "dllSha256": "b77771860c6199ba945b7c4267658227ca050c313f753d09f9fda070ea0c3710",
-  "playerGuideSha256": "03dbdad49c31ee6c1faf991bb87688e7fd417555c38a8e9647a32a910974b9b2",
-  "fourFileZip": true,
-  "publicBaseline": "2.1.40"
+  "distribution": "FB MM Game DLL",
+  "archive": "GamedayAtmosphere-2.1.43-FBMM.zip",
+  "archiveSha256": "a8707c69c063712d95865345e5240fd96b8dafa71a8a3780827e70751bcb235f",
+  "dllSha256": "607072570115a5a65fac4a7aa824dcbed7299d72f379dc53ec0d1f7768affb48",
+  "publicBaseline": "2.1.41",
+  "verification": "GamedayAtmosphere-2.1.43-verification.json"
 }
